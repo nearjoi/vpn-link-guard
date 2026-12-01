@@ -1,20 +1,27 @@
 {
   "channel": "Happ_VPN_official",
   "current": {
-    "link": "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fb2JzaGlpaWlpaWksMTc5NjA1MDAzNgu6m-NUUoVE/auto",
-    "message_id": 4524,
-    "msg_date": "2026-11-30T16:51:57+00:00",
-    "became_current_utc": "2026-11-30T17:01:49Z",
-    "kind": "none",
-    "servers": null,
-    "http_status": 404,
-    "note": "Ссылка не отвечает (HTTP 404) — похоже, она уже недействительна",
+    "link": "https://jahrakal.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fb2JzaGlpaWlpLDE3OTYxMzk0ODAQxP-kkkCh_/auto",
+    "message_id": 4526,
+    "msg_date": "2026-12-01T15:42:09+00:00",
+    "became_current_utc": "2026-12-01T15:52:05Z",
+    "kind": "base64",
+    "servers": 172,
+    "http_status": 200,
+    "note": null,
     "extra_links": [
-      "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fb2JzaGlpaWlpaWksMTc5NjA1MDAzNgu6m-NUUoVE/auto"
+      "https://jahrakal.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fb2JzaGlpaWlpLDE3OTYxMzk0ODAQxP-kkkCh_/auto"
     ],
-    "checked_utc": "2026-12-01T15:41:54Z"
+    "checked_utc": "2026-12-01T15:52:05Z"
   },
   "history": [
+    {
+      "link": "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fb2JzaGlpaWlpaWksMTc5NjA1MDAzNgu6m-NUUoVE/auto",
+      "message_id": 4524,
+      "msg_date": "2026-11-30T16:51:57+00:00",
+      "since_utc": "2026-11-30T17:01:49Z",
+      "servers": null
+    },
     {
       "link": "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fb2JzaGlpaSwxNzk2MDI1NTUwF9JfFjqPSI/auto",
       "message_id": 4522,
@@ -111,13 +118,6 @@
       "message_id": 4493,
       "msg_date": "2026-11-22T14:41:37+00:00",
       "since_utc": "2026-11-22T14:49:29Z",
-      "servers": null
-    },
-    {
-      "link": "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fb2JzaGlpLDE3OTUzMzI4NzM8fTOUQd2Oa/auto",
-      "message_id": 4492,
-      "msg_date": "2026-11-22T07:38:32+00:00",
-      "since_utc": "2026-11-22T07:49:13Z",
       "servers": null
     }
   ],
@@ -493,7 +493,11 @@
     "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fb2JzaGlpaWlpaWksMTc5NjA1MDAzNgu6m-NUUoVE/auto": {
       "message_id": 4525,
       "first_seen_utc": "2026-12-01T15:41:54Z"
+    },
+    "https://jahrakal.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fb2JzaGlpaWlpLDE3OTYxMzk0ODAQxP-kkkCh_/auto": {
+      "message_id": 4526,
+      "first_seen_utc": "2026-12-01T15:52:05Z"
     }
   },
-  "last_run_utc": "2026-12-01T15:41:41Z"
+  "last_run_utc": "2026-12-01T15:51:58Z"
 }
