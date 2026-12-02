@@ -6,13 +6,13 @@
     "msg_date": "2026-12-02T15:30:15+00:00",
     "became_current_utc": "2026-12-02T15:39:45Z",
     "kind": "base64",
-    "servers": 168,
+    "servers": 178,
     "http_status": 200,
     "note": null,
     "extra_links": [
       "https://jahrakal.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fb2JzaGlpaSwxNzk2MjI1MjA4VhKjCpWipC/auto"
     ],
-    "checked_utc": "2026-12-02T17:52:11Z"
+    "checked_utc": "2026-12-02T18:02:21Z"
   },
   "history": [
     {
@@ -504,8 +504,8 @@
     },
     "https://jahrakal.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fb2JzaGlpaSwxNzk2MjI1MjA4VhKjCpWipC/auto": {
       "message_id": 4530,
-      "first_seen_utc": "2026-12-02T17:52:11Z"
+      "first_seen_utc": "2026-12-02T18:02:21Z"
     }
   },
-  "last_run_utc": "2026-12-02T17:52:04Z"
+  "last_run_utc": "2026-12-02T18:02:14Z"
 }
