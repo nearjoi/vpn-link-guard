@@ -6,13 +6,13 @@
     "msg_date": "2026-12-03T15:56:24+00:00",
     "became_current_utc": "2026-12-03T16:03:39Z",
     "kind": "base64",
-    "servers": 102,
+    "servers": 91,
     "http_status": 200,
     "note": null,
     "extra_links": [
       "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FYXNkYXNkc2FkLDE3OTYzMTMyNzIpmV278O9c2"
     ],
-    "checked_utc": "2026-12-04T03:30:12Z"
+    "checked_utc": "2026-12-04T03:40:21Z"
   },
   "history": [
     {
@@ -508,8 +508,8 @@
     },
     "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FYXNkYXNkc2FkLDE3OTYzMTMyNzIpmV278O9c2": {
       "message_id": 4531,
-      "first_seen_utc": "2026-12-04T03:30:12Z"
+      "first_seen_utc": "2026-12-04T03:40:21Z"
     }
   },
-  "last_run_utc": "2026-12-04T03:30:06Z"
+  "last_run_utc": "2026-12-04T03:40:15Z"
 }
