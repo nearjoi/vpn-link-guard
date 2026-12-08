@@ -1,20 +1,27 @@
 {
   "channel": "Happ_VPN_official",
   "current": {
-    "link": "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fa2tNRFpLLDE3OTY3MTIzMzkR7cLxxOAsO",
-    "message_id": 4544,
-    "msg_date": "2026-12-08T06:50:35+00:00",
-    "became_current_utc": "2026-12-08T06:57:23Z",
-    "kind": "none",
-    "servers": null,
-    "http_status": 404,
-    "note": "Ссылка не отвечает (HTTP 404) — похоже, она уже недействительна",
+    "link": "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fb2JzaGlpaSwxNzk2NzM3MjE0WBxvTRlv9r",
+    "message_id": 4545,
+    "msg_date": "2026-12-08T13:55:06+00:00",
+    "became_current_utc": "2026-12-08T13:56:44Z",
+    "kind": "base64",
+    "servers": 52,
+    "http_status": 200,
+    "note": null,
     "extra_links": [
-      "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fa2tNRFpLLDE3OTY3MTIzMzkR7cLxxOAsO"
+      "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fb2JzaGlpaSwxNzk2NzM3MjE0WBxvTRlv9r"
     ],
-    "checked_utc": "2026-12-08T13:46:33Z"
+    "checked_utc": "2026-12-08T13:56:44Z"
   },
   "history": [
+    {
+      "link": "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fa2tNRFpLLDE3OTY3MTIzMzkR7cLxxOAsO",
+      "message_id": 4544,
+      "msg_date": "2026-12-08T06:50:35+00:00",
+      "since_utc": "2026-12-08T06:57:23Z",
+      "servers": null
+    },
     {
       "link": "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fb2JzaGlpaSwxNzk2NjUyMTk2EdwH-IbjWi",
       "message_id": 4543,
@@ -112,13 +119,6 @@
       "msg_date": "2026-12-01T15:42:09+00:00",
       "since_utc": "2026-12-01T15:52:05Z",
       "servers": 226
-    },
-    {
-      "link": "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fb2JzaGlpaWlpaWksMTc5NjA1MDAzNgu6m-NUUoVE/auto",
-      "message_id": 4524,
-      "msg_date": "2026-11-30T16:51:57+00:00",
-      "since_utc": "2026-11-30T17:01:49Z",
-      "servers": null
     }
   ],
   "seen": {
@@ -553,7 +553,11 @@
     "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fa2tNRFpLLDE3OTY3MTIzMzkR7cLxxOAsO": {
       "message_id": 4544,
       "first_seen_utc": "2026-12-08T13:46:33Z"
+    },
+    "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fb2JzaGlpaSwxNzk2NzM3MjE0WBxvTRlv9r": {
+      "message_id": 4545,
+      "first_seen_utc": "2026-12-08T13:56:44Z"
     }
   },
-  "last_run_utc": "2026-12-08T13:46:20Z"
+  "last_run_utc": "2026-12-08T13:56:37Z"
 }
