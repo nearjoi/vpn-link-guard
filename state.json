@@ -1,20 +1,27 @@
 {
   "channel": "Happ_VPN_official",
   "current": {
-    "link": "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fb2JzaGlpaSwxNzk2NjUyMTk2EdwH-IbjWi",
-    "message_id": 4543,
-    "msg_date": "2026-12-07T14:05:24+00:00",
-    "became_current_utc": "2026-12-07T14:15:48Z",
+    "link": "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fa2tNRFpLLDE3OTY3MTIzMzkR7cLxxOAsO",
+    "message_id": 4544,
+    "msg_date": "2026-12-08T06:50:35+00:00",
+    "became_current_utc": "2026-12-08T06:57:23Z",
     "kind": "base64",
-    "servers": 69,
+    "servers": 76,
     "http_status": 200,
     "note": null,
     "extra_links": [
-      "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fb2JzaGlpaSwxNzk2NjUyMTk2EdwH-IbjWi"
+      "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fa2tNRFpLLDE3OTY3MTIzMzkR7cLxxOAsO"
     ],
-    "checked_utc": "2026-12-08T06:47:12Z"
+    "checked_utc": "2026-12-08T06:57:23Z"
   },
   "history": [
+    {
+      "link": "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fb2JzaGlpaSwxNzk2NjUyMTk2EdwH-IbjWi",
+      "message_id": 4543,
+      "msg_date": "2026-12-07T14:05:24+00:00",
+      "since_utc": "2026-12-07T14:15:48Z",
+      "servers": 69
+    },
     {
       "link": "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fb2JzaGlpaSwxNzk2NjM1NTcxOMZj76JxhB",
       "message_id": 4541,
@@ -112,13 +119,6 @@
       "msg_date": "2026-11-30T16:51:57+00:00",
       "since_utc": "2026-11-30T17:01:49Z",
       "servers": null
-    },
-    {
-      "link": "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fb2JzaGlpaSwxNzk2MDI1NTUwF9JfFjqPSI/auto",
-      "message_id": 4522,
-      "msg_date": "2026-11-30T08:02:04+00:00",
-      "since_utc": "2026-11-30T08:06:47Z",
-      "servers": 190
     }
   ],
   "seen": {
@@ -549,7 +549,11 @@
     "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fb2JzaGlpaSwxNzk2NjUyMTk2EdwH-IbjWi": {
       "message_id": 4543,
       "first_seen_utc": "2026-12-08T06:47:12Z"
+    },
+    "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fa2tNRFpLLDE3OTY3MTIzMzkR7cLxxOAsO": {
+      "message_id": 4544,
+      "first_seen_utc": "2026-12-08T06:57:23Z"
     }
   },
-  "last_run_utc": "2026-12-08T06:47:04Z"
+  "last_run_utc": "2026-12-08T06:57:15Z"
 }
