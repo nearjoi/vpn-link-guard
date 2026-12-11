@@ -5,14 +5,14 @@
     "message_id": 4553,
     "msg_date": "2026-12-10T19:15:17+00:00",
     "became_current_utc": "2026-12-10T19:20:52Z",
-    "kind": "base64",
-    "servers": 47,
+    "kind": "unknown",
+    "servers": null,
     "http_status": 200,
-    "note": null,
+    "note": "Ответ ссылки не похож на файл подписки",
     "extra_links": [
       "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fb2JzaGlpaSwxNzk2OTI5OTgxmPk2FQ2j8c"
     ],
-    "checked_utc": "2026-12-11T04:10:47Z"
+    "checked_utc": "2026-12-11T04:21:00Z"
   },
   "history": [
     {
@@ -588,8 +588,8 @@
     },
     "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fb2JzaGlpaSwxNzk2OTI5OTgxmPk2FQ2j8c": {
       "message_id": 4553,
-      "first_seen_utc": "2026-12-11T04:10:47Z"
+      "first_seen_utc": "2026-12-11T04:21:00Z"
     }
   },
-  "last_run_utc": "2026-12-11T04:10:40Z"
+  "last_run_utc": "2026-12-11T04:20:50Z"
 }
