@@ -1,20 +1,27 @@
 {
   "channel": "Happ_VPN_official",
   "current": {
-    "link": "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FenJnT1k2LDE3OTc2MDczMDks1rZKx_QTq",
-    "message_id": 4573,
-    "msg_date": "2026-12-18T15:24:40+00:00",
-    "became_current_utc": "2026-12-18T15:33:21Z",
+    "link": "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FYnExc3NBLDE3OTc2NjE1OTYX9nZupk5H1",
+    "message_id": 4574,
+    "msg_date": "2026-12-19T06:30:16+00:00",
+    "became_current_utc": "2026-12-19T06:36:56Z",
     "kind": "base64",
-    "servers": 56,
+    "servers": 43,
     "http_status": 200,
     "note": null,
     "extra_links": [
-      "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FenJnT1k2LDE3OTc2MDczMDks1rZKx_QTq"
+      "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FYnExc3NBLDE3OTc2NjE1OTYX9nZupk5H1"
     ],
-    "checked_utc": "2026-12-19T06:26:46Z"
+    "checked_utc": "2026-12-19T06:36:56Z"
   },
   "history": [
+    {
+      "link": "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FenJnT1k2LDE3OTc2MDczMDks1rZKx_QTq",
+      "message_id": 4573,
+      "msg_date": "2026-12-18T15:24:40+00:00",
+      "since_utc": "2026-12-18T15:33:21Z",
+      "servers": 56
+    },
     {
       "link": "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FaWN5M3RsLDE3OTc1ODYwMTkR4-gJITE6x",
       "message_id": 4572,
@@ -112,13 +119,6 @@
       "msg_date": "2026-12-12T14:00:51+00:00",
       "since_utc": "2026-12-12T14:03:40Z",
       "servers": 33
-    },
-    {
-      "link": "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FSGFQSlQzLDE3OTcwNjYzMzUtlqdajDlve",
-      "message_id": 4558,
-      "msg_date": "2026-12-12T09:09:21+00:00",
-      "since_utc": "2026-12-12T09:11:31Z",
-      "servers": 34
     }
   ],
   "seen": {
@@ -665,7 +665,11 @@
     "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FenJnT1k2LDE3OTc2MDczMDks1rZKx_QTq": {
       "message_id": 4573,
       "first_seen_utc": "2026-12-19T06:26:46Z"
+    },
+    "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FYnExc3NBLDE3OTc2NjE1OTYX9nZupk5H1": {
+      "message_id": 4574,
+      "first_seen_utc": "2026-12-19T06:36:56Z"
     }
   },
-  "last_run_utc": "2026-12-19T06:26:36Z"
+  "last_run_utc": "2026-12-19T06:36:49Z"
 }
