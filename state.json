@@ -6,13 +6,13 @@
     "msg_date": "2026-12-23T06:37:35+00:00",
     "became_current_utc": "2026-12-23T06:41:40Z",
     "kind": "base64",
-    "servers": 69,
+    "servers": 63,
     "http_status": 200,
     "note": null,
     "extra_links": [
       "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FZ05UNzRmLDE3OTgwMDc2NTU6QCeZ9Qhv1"
     ],
-    "checked_utc": "2026-12-23T10:57:44Z"
+    "checked_utc": "2026-12-23T11:07:55Z"
   },
   "history": [
     {
@@ -708,8 +708,8 @@
     },
     "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FZ05UNzRmLDE3OTgwMDc2NTU6QCeZ9Qhv1": {
       "message_id": 4585,
-      "first_seen_utc": "2026-12-23T10:57:44Z"
+      "first_seen_utc": "2026-12-23T11:07:55Z"
     }
   },
-  "last_run_utc": "2026-12-23T10:57:36Z"
+  "last_run_utc": "2026-12-23T11:07:47Z"
 }
