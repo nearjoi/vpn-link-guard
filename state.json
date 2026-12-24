@@ -1,20 +1,27 @@
 {
   "channel": "Happ_VPN_official",
   "current": {
-    "link": "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FMnhGVUU1LDE3OTgxMDA1MzEaVpezPQLPm",
-    "message_id": 4587,
-    "msg_date": "2026-12-24T08:24:10+00:00",
-    "became_current_utc": "2026-12-24T08:30:19Z",
+    "link": "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FdlZIaGJVLDE3OTgxMzMxMDIIgweMAg65f",
+    "message_id": 4588,
+    "msg_date": "2026-12-24T17:28:02+00:00",
+    "became_current_utc": "2026-12-24T17:34:49Z",
     "kind": "base64",
-    "servers": 73,
+    "servers": 76,
     "http_status": 200,
     "note": null,
     "extra_links": [
-      "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FMnhGVUU1LDE3OTgxMDA1MzEaVpezPQLPm"
+      "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FdlZIaGJVLDE3OTgxMzMxMDIIgweMAg65f"
     ],
-    "checked_utc": "2026-12-24T17:24:38Z"
+    "checked_utc": "2026-12-24T17:34:49Z"
   },
   "history": [
+    {
+      "link": "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FMnhGVUU1LDE3OTgxMDA1MzEaVpezPQLPm",
+      "message_id": 4587,
+      "msg_date": "2026-12-24T08:24:10+00:00",
+      "since_utc": "2026-12-24T08:30:19Z",
+      "servers": 73
+    },
     {
       "link": "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FM2JrbkkxLDE3OTgwMjkwNDM5iSJgaVg3H/auto",
       "message_id": 4586,
@@ -112,13 +119,6 @@
       "msg_date": "2026-12-18T09:30:23+00:00",
       "since_utc": "2026-12-18T09:34:26Z",
       "servers": 49
-    },
-    {
-      "link": "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FeVVVcHE2LDE3OTc1MjExNDYHvA8l81Us5",
-      "message_id": 4571,
-      "msg_date": "2026-12-17T15:29:35+00:00",
-      "since_utc": "2026-12-17T15:34:54Z",
-      "servers": 45
     }
   ],
   "seen": {
@@ -717,7 +717,11 @@
     "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FMnhGVUU1LDE3OTgxMDA1MzEaVpezPQLPm": {
       "message_id": 4587,
       "first_seen_utc": "2026-12-24T17:24:38Z"
+    },
+    "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FdlZIaGJVLDE3OTgxMzMxMDIIgweMAg65f": {
+      "message_id": 4588,
+      "first_seen_utc": "2026-12-24T17:34:49Z"
     }
   },
-  "last_run_utc": "2026-12-24T17:24:28Z"
+  "last_run_utc": "2026-12-24T17:34:42Z"
 }
