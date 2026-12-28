@@ -1,20 +1,27 @@
 {
   "channel": "Happ_VPN_official",
   "current": {
-    "link": "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FRHp1ekFqLDE3OTg0NDQxMDg0SnCHi_IJo",
-    "message_id": 4597,
-    "msg_date": "2026-12-28T07:51:30+00:00",
-    "became_current_utc": "2026-12-28T07:57:29Z",
-    "kind": "none",
-    "servers": null,
-    "http_status": 404,
-    "note": "Ссылка не отвечает (HTTP 404) — похоже, она уже недействительна",
+    "link": "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FMU1JY2FsLDE3OTg0NjM3MTksDVi99319u",
+    "message_id": 4598,
+    "msg_date": "2026-12-28T13:18:09+00:00",
+    "became_current_utc": "2026-12-28T13:28:30Z",
+    "kind": "base64",
+    "servers": 72,
+    "http_status": 200,
+    "note": null,
     "extra_links": [
-      "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FRHp1ekFqLDE3OTg0NDQxMDg0SnCHi_IJo"
+      "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FMU1JY2FsLDE3OTg0NjM3MTksDVi99319u"
     ],
-    "checked_utc": "2026-12-28T13:18:20Z"
+    "checked_utc": "2026-12-28T13:28:30Z"
   },
   "history": [
+    {
+      "link": "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FRHp1ekFqLDE3OTg0NDQxMDg0SnCHi_IJo",
+      "message_id": 4597,
+      "msg_date": "2026-12-28T07:51:30+00:00",
+      "since_utc": "2026-12-28T07:57:29Z",
+      "servers": null
+    },
     {
       "link": "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FNk04MG9xLDE3OTgzOTk1OTELxVTBZOXcW",
       "message_id": 4596,
@@ -112,13 +119,6 @@
       "msg_date": "2026-12-22T08:56:03+00:00",
       "since_utc": "2026-12-22T09:06:05Z",
       "servers": 55
-    },
-    {
-      "link": "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FbU53dDBhLDE3OTc4NzQ1MjkoXVs817B7G",
-      "message_id": 4582,
-      "msg_date": "2026-12-21T17:37:38+00:00",
-      "since_utc": "2026-12-21T17:41:39Z",
-      "servers": null
     }
   ],
   "seen": {
@@ -757,7 +757,11 @@
     "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FRHp1ekFqLDE3OTg0NDQxMDg0SnCHi_IJo": {
       "message_id": 4597,
       "first_seen_utc": "2026-12-28T13:18:20Z"
+    },
+    "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FMU1JY2FsLDE3OTg0NjM3MTksDVi99319u": {
+      "message_id": 4598,
+      "first_seen_utc": "2026-12-28T13:28:30Z"
     }
   },
-  "last_run_utc": "2026-12-28T13:18:09Z"
+  "last_run_utc": "2026-12-28T13:28:22Z"
 }
