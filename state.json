@@ -5,14 +5,14 @@
     "message_id": 4610,
     "msg_date": "2027-01-01T18:35:09+00:00",
     "became_current_utc": "2027-01-01T18:37:00Z",
-    "kind": "base64",
-    "servers": 58,
+    "kind": "landing",
+    "servers": null,
     "http_status": 200,
-    "note": null,
+    "note": "Сервер подтверждает «Подписка активна», но сам конфиг отдаёт только VPN-приложениям (проверил 8 клиентских User-Agent). Ссылка рабочая — вставь её в приложение напрямую; sub.txt оставлен прежним и обновится, когда удастся скачать конфиг.",
     "extra_links": [
       "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FQU9mRm9tLDE3OTg4MjgzMzk4y1f6KO5Js"
     ],
-    "checked_utc": "2027-01-02T09:11:26Z"
+    "checked_utc": "2027-01-02T09:21:40Z"
   },
   "history": [
     {
@@ -804,8 +804,8 @@
     },
     "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FQU9mRm9tLDE3OTg4MjgzMzk4y1f6KO5Js": {
       "message_id": 4610,
-      "first_seen_utc": "2027-01-02T09:11:26Z"
+      "first_seen_utc": "2027-01-02T09:21:40Z"
     }
   },
-  "last_run_utc": "2027-01-02T09:11:19Z"
+  "last_run_utc": "2027-01-02T09:21:29Z"
 }
