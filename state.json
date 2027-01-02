@@ -1,20 +1,27 @@
 {
   "channel": "Happ_VPN_official",
   "current": {
-    "link": "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FQU9mRm9tLDE3OTg4MjgzMzk4y1f6KO5Js",
-    "message_id": 4610,
-    "msg_date": "2027-01-01T18:35:09+00:00",
-    "became_current_utc": "2027-01-01T18:37:00Z",
-    "kind": "landing",
-    "servers": null,
+    "link": "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FcjRsRUd6LDE3OTg4ODE4MjMISLOr0Vtye",
+    "message_id": 4611,
+    "msg_date": "2027-01-02T09:24:03+00:00",
+    "became_current_utc": "2027-01-02T09:31:52Z",
+    "kind": "base64",
+    "servers": 65,
     "http_status": 200,
-    "note": "Сервер подтверждает «Подписка активна», но сам конфиг отдаёт только VPN-приложениям (проверил 8 клиентских User-Agent). Ссылка рабочая — вставь её в приложение напрямую; sub.txt оставлен прежним и обновится, когда удастся скачать конфиг.",
+    "note": null,
     "extra_links": [
-      "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FQU9mRm9tLDE3OTg4MjgzMzk4y1f6KO5Js"
+      "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FcjRsRUd6LDE3OTg4ODE4MjMISLOr0Vtye"
     ],
-    "checked_utc": "2027-01-02T09:21:40Z"
+    "checked_utc": "2027-01-02T09:31:52Z"
   },
   "history": [
+    {
+      "link": "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FQU9mRm9tLDE3OTg4MjgzMzk4y1f6KO5Js",
+      "message_id": 4610,
+      "msg_date": "2027-01-01T18:35:09+00:00",
+      "since_utc": "2027-01-01T18:37:00Z",
+      "servers": null
+    },
     {
       "link": "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FZ3VBV2Z3LDE3OTg4MTM4NzU4vzrIYfDgJ",
       "message_id": 4609,
@@ -111,13 +118,6 @@
       "message_id": 4595,
       "msg_date": "2026-12-27T15:33:36+00:00",
       "since_utc": "2026-12-27T15:35:37Z",
-      "servers": 60
-    },
-    {
-      "link": "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2Fa1hIcXZVLDE3OTgzNjA0NTgRqtL304QiR",
-      "message_id": 4594,
-      "msg_date": "2026-12-27T08:36:37+00:00",
-      "since_utc": "2026-12-27T08:39:13Z",
       "servers": 60
     }
   ],
@@ -805,7 +805,11 @@
     "https://walide.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FQU9mRm9tLDE3OTg4MjgzMzk4y1f6KO5Js": {
       "message_id": 4610,
       "first_seen_utc": "2027-01-02T09:21:40Z"
+    },
+    "https://doroguuuuu.ru/exec?url=http%3A%2F%2F144.31.5.17%3A5051%2Fecnnqn%2Fsub%2FcjRsRUd6LDE3OTg4ODE4MjMISLOr0Vtye": {
+      "message_id": 4611,
+      "first_seen_utc": "2027-01-02T09:31:52Z"
     }
   },
-  "last_run_utc": "2027-01-02T09:21:29Z"
+  "last_run_utc": "2027-01-02T09:31:44Z"
 }
